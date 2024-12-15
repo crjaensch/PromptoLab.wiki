@@ -6,7 +6,7 @@ The cross-platform application, named PromptoLab, is designed to facilitate the 
 
 1. User Interface
 
-- The app utilizes PySide6 for building a modern GUI, featuring a main window with tabbed navigation to organize different functionalities.
+- The app utilizes PySide6 for building a modern cross-platform native GUI application, featuring a main window with tabbed navigation to organize different functionalities.
 
 - Key components include:
     - Prompts Catalog: Manage and select prompts for evaluation.
